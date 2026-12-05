@@ -1,0 +1,43 @@
+{
+  "name": "dsh-skill-autoevolve",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Track real DSH skill usage and, for allowlisted local skills with eval, apply a controlled model-generated improvement through the skill-iteration pipeline.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/autoevolve.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "locale",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hahaandxixi/dsh-skill-autoevolve.git"
+  },
+  "homepage": "https://github.com/hahaandxixi/dsh-skill-autoevolve",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "skills",
+    "self-improvement",
+    "autoevolve"
+  ]
+}

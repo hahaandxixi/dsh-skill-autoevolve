@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Skill auto-evolve",
+    "description": "Track which skills a project actually uses and record lessons for controlled skill optimization.",
+    "detail": "docs/DETAIL.md"
+  }
+}

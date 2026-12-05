@@ -1,0 +1,6 @@
+# dsh-skill-autoevolve: records real skill loads per project and exposes
+# usage/lesson tools for the controlled skill-iteration pipeline.
+- insert:
+    - id: skill-autoevolve
+      name: dsh-skill-autoevolve
+      config: {}
