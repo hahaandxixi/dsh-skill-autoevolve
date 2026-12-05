@@ -1,0 +1,41 @@
+﻿{
+    "format":  1,
+    "title":  {
+                  "en":  "Skill auto-evolve",
+                  "zh":  "技能自动演进"
+              },
+    "description":  {
+                        "en":  "Usage tracking and automatic, eval-gated skill improvements for DSH.",
+                        "zh":  "DSH 技能使用统计与带评测门的自动优化。"
+                    },
+    "plugins":  [
+                    {
+                        "name":  "dsh-skill-autoevolve",
+                        "title":  {
+                                      "en":  "Skill auto-evolve",
+                                      "zh":  "技能自动演进"
+                                  },
+                        "description":  {
+                                            "en":  "Track real skill usage and apply controlled model-generated improvements with eval, backup, and rollback.",
+                                            "zh":  "记录真实 skill 使用，并用当前 DSH 模型生成改进；经评测、备份后应用，可回滚。"
+                                        },
+                        "icon":  "icon.svg",
+                        "author":  "hahaandxixi",
+                        "homepage":  "https://github.com/hahaandxixi/dsh-skill-autoevolve#readme",
+                        "repository":  {
+                                           "url":  "https://github.com/hahaandxixi/dsh-skill-autoevolve"
+                                       },
+                        "versions":  [
+                                         {
+                                             "version":  "0.1.0",
+                                             "publishTimestamp":  1796492855,
+                                             "source":  {
+                                                            "type":  "git",
+                                                            "url":  "https://github.com/hahaandxixi/dsh-skill-autoevolve",
+                                                            "commit":  "36814a9dd9710e1f43d05d4c9f08cbe6a25c3266"
+                                                        }
+                                         }
+                                     ]
+                    }
+                ]
+}
