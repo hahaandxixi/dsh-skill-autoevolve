@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Skill auto-evolve">
+  <rect width="64" height="64" rx="14" fill="#0e2238"/>
+  <path d="M18 42V22h9.5a10.5 10.5 0 0 1 0 21H18Zm8-5h1.5a5.5 5.5 0 0 0 0-11H26v11Z" fill="#fcfbf8"/>
+  <path d="M40 20c3.5 4.6 4.7 8.2 4.7 12s-1.2 7.4-4.7 12" fill="none" stroke="#93c5fd" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="48" cy="32" r="3" fill="#93c5fd"/>
+</svg>

@@ -45,6 +45,16 @@ propose → 写入候选 → validate → eval → backup → apply
 
 输出截断、校验失败或 eval 失败都不会应用。自动应用写入 ledger 和 `automation.log`。
 
+## 社区索引安装
+
+这个插件以社区插件形式发布。打开 DSH 的 **插件 → 发现**，添加索引源：
+
+```text
+https://raw.githubusercontent.com/hahaandxixi/dsh-skill-autoevolve/main/market/index.json
+```
+
+确认来源后即可安装。官方 DSH 仓库暂不接受外部 PR，因此这里使用官方支持的社区插件索引方式。
+
 ## 与流水线配合
 
 也可以手动运行：

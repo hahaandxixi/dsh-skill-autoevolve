@@ -1,7 +1,6 @@
 {
   "name": "dsh-skill-autoevolve",
   "version": "0.1.0",
-  "private": true,
   "type": "module",
   "description": "Track real DSH skill usage and, for allowlisted local skills with eval, apply a controlled model-generated improvement through the skill-iteration pipeline.",
   "main": "index.js",
@@ -11,7 +10,8 @@
   "exports": {
     ".": "./index.js",
     "./package.json": "./package.json",
-    "./locale/*.json": "./locale/*.json"
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
   },
   "files": [
     "index.js",
@@ -20,7 +20,9 @@
     "locale",
     "docs",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "icon.svg",
+    "market"
   ],
   "dsh": {
     "bundle": {
